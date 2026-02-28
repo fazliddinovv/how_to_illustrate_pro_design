@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NOVA — Premium Landing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- scroll progress -->
+  <div class="progress" id="progress"></div>
+
+  <!-- ambient blobs -->
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <header class="nav glass">
+    <a class="brand" href="#">
+      <span class="logo"></span>
+      <span>NOVA</span>
+    </a>
+
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn ghost" id="openModal">Demo</button>
+      <button class="btn primary" id="scrollToPricing">Get Started</button>
+    </div>
+
+    <button class="burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mobile glass" id="mobile">
+    <a href="#features">Features</a>
+    <a href="#showcase">Showcase</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <button class="btn primary" id="mStart">Get Started</button>
+  </div>
+
+  <!-- HERO -->
+  <main class="hero">
+    <section class="hero-inner">
+      <div class="badge reveal">
+        <span class="dot"></span>
+        <span>2026 trend • Ultra modern UI</span>
+      </div>
+
+      <h1 class="title reveal">
+        Dizayn shunchaki chiroyli emas — <br/>
+        <span class="grad">hayrat</span> uyg‘otadi.
+      </h1>
+
+      <p class="subtitle reveal">
+        <span class="typing" id="typing"></span>
+        <span class="cursor">|</span>
+      </p>
+
+      <div class="cta reveal">
+        <button class="btn primary big" id="openModal2">Live Preview</button>
+        <button class="btn ghost big" id="scrollToShowcase">Ko‘rish</button>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat glass">
+          <div class="num" data-count="98">0</div>
+          <div class="lab">Perf score</div>
+        </div>
+        <div class="stat glass">
+          <div class="num" data-count="120">0</div>
+          <div class="lab">Components</div>
+        </div>
+        <div class="stat glass">
+          <div class="num" data-count="24">0</div>
+          <div class="lab">Animations</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERO VISUAL -->
+    <aside class="hero-visual reveal">
+      <div class="frame glass" id="tilt">
+        <div class="frame-top">
+          <span class="pill"></span><span class="pill"></span><span class="pill"></span>
+          <span class="frame-title">NOVA Studio</span>
+        </div>
+
+        <div class="grid">
+          <div class="card glow">
+            <div class="icon">✦</div>
+            <h3>Smart Motion</h3>
+            <p>Scroll bilan jonli “reveal”, blur, glow, 3D.</p>
+          </div>
+          <div class="card glow">
+            <div class="icon">⚡</div>
+            <h3>Fast UI</h3>
+            <p>Lightweight, kutubxonasiz, tez ishlaydi.</p>
+          </div>
+          <div class="card glow wide">
+            <div class="icon">☁</div>
+            <h3>Glass + Gradient</h3>
+            <p>Premium ko‘rinish: shisha effekt + dinamik ranglar.</p>
+          </div>
+        </div>
+
+        <div class="scanline"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="head reveal">
+        <h2>Features</h2>
+        <p>Bir sahifada “premium product” taassuroti beradigan effektlar.</p>
+      </div>
+
+      <div class="features">
+        <div class="feature glass reveal">
+          <div class="f-top">
+            <span class="chip">UI</span>
+            <span class="chip">Motion</span>
+          </div>
+          <h3>Reveal on scroll</h3>
+          <p>Elementlar scroll bilan chiqadi — e’tiborni ushlab turadi.</p>
+        </div>
+
+        <div class="feature glass reveal">
+          <div class="f-top">
+            <span class="chip">UX</span>
+            <span class="chip">Micro</span>
+          </div>
+          <h3>Hover glow + tilt</h3>
+          <p>Kartalar “yorishadi” va yengil 3D ko‘rinadi.</p>
+        </div>
+
+        <div class="feature glass reveal">
+          <div class="f-top">
+            <span class="chip">Brand</span>
+            <span class="chip">2026</span>
+          </div>
+          <h3>Animated gradients</h3>
+          <p>Ranglar sekin harakatlanadi — futuristik vibe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section class="section" id="showcase">
+    <div class="container">
+      <div class="head reveal">
+        <h2>Showcase</h2>
+        <p>Pastga tushing — har bir blok jonlanadi.</p>
+      </div>
+
+      <div class="showcase">
+        <div class="panel glass reveal">
+          <h3>Neon Dashboard</h3>
+          <p>Minimal + premium. Ajoyib kontrast, “wow” effekt.</p>
+          <div class="mini-chart">
+            <div class="bar" style="--h:40%"></div>
+            <div class="bar" style="--h:70%"></div>
+            <div class="bar" style="--h:55%"></div>
+            <div class="bar" style="--h:85%"></div>
+            <div class="bar" style="--h:62%"></div>
+          </div>
+        </div>
+
+        <div class="panel glass reveal">
+          <h3>Auto Highlights</h3>
+          <p>Mouse yuritgan joyda yorqin “spotlight” paydo bo‘ladi.</p>
+          <div class="spot" id="spot">
+            <div class="spot-inner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="head reveal">
+        <h2>Pricing</h2>
+        <p>Oddiy, lekin juda premium ko‘rinishda.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="price glass reveal">
+          <h3>Starter</h3>
+          <p class="p-muted">Portfolio / Landing</p>
+          <div class="money"><span>$</span>9 <em>/mo</em></div>
+          <ul>
+            <li>3 pages</li>
+            <li>Basic animations</li>
+            <li>Email support</li>
+          </ul>
+          <button class="btn ghost full">Choose</button>
+        </article>
+
+        <article class="price glass featured reveal">
+          <div class="ribbon">Most Popular</div>
+          <h3>Pro</h3>
+          <p class="p-muted">Startup / Product</p>
+          <div class="money"><span>$</span>29 <em>/mo</em></div>
+          <ul>
+            <li>10 pages</li>
+            <li>All animations</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="btn primary full">Choose</button>
+        </article>
+
+        <article class="price glass reveal">
+          <h3>Studio</h3>
+          <p class="p-muted">Agency / SaaS</p>
+          <div class="money"><span>$</span>79 <em>/mo</em></div>
+          <ul>
+            <li>Unlimited</li>
+            <li>Custom motion</li>
+            <li>24/7 support</li>
+          </ul>
+          <button class="btn ghost full">Choose</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="head reveal">
+        <h2>FAQ</h2>
+        <p>Tez-tez beriladigan savollar.</p>
+      </div>
+
+      <div class="faq">
+        <details class="glass reveal">
+          <summary>Bu dizaynni o‘zimga moslab o‘zgartira olamanmi?</summary>
+          <p>Ha. Ranglar, matnlar, bloklar — hammasi oson o‘zgaradi.</p>
+        </details>
+        <details class="glass reveal">
+          <summary>JavaScript ko‘pmi?</summary>
+          <p>Yo‘q. Faqat animatsiya va kichik interaktivlar uchun.</p>
+        </details>
+        <details class="glass reveal">
+          <summary>Telefonlarda ham chiroyli ko‘rinadimi?</summary>
+          <p>Ha, responsive. Burger menu ham bor.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brandline">
+        <span class="logo"></span>
+        <div>
+          <strong>NOVA</strong>
+          <p>Premium UI — HTML/CSS/JS</p>
+        </div>
+      </div>
+      <p class="copy">© 2026 NOVA. Crafted for “wow”.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-backdrop" id="closeModal"></div>
+    <div class="modal-card glass">
+      <h3>Demo Modal</h3>
+      <p>Bu yerga kontakting, forma yoki video qo‘shsa bo‘ladi.</p>
+      <div class="modal-actions">
+        <button class="btn ghost" id="closeModal2">Close</button>
+        <button class="btn primary" id="pulse">Pulse</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
